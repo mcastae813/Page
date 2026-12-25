@@ -1,7 +1,7 @@
 # Page
 
-Practice web pages from 2021, published with GitHub Pages at
-https://mcastae813.github.io/Page/
+Practice web pages from 2021. The site was taken offline and this
+repository archived in December 2026; it is kept for reference only.
 
 ## What is here
 
@@ -22,7 +22,7 @@ file yet.
 ## Known limits
 
 - The contact form in `indx.html` posts to `website/bat/contact.php`.
-  GitHub Pages does not run PHP, so the form cannot send mail there. The
+  It never ran: GitHub Pages, where the site used to live, has no PHP. The
   script also still has the template's placeholder recipient address.
 - There is no build step. Open `index.html` in a browser to view the
   pages locally.
